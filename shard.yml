@@ -1,0 +1,10 @@
+name: ara3577
+version: 0.1.0
+authors:
+  - allyxzs
+description: "RAW & Editing Workflow Storage Estimator — estimates cards and backups for RAW files: gigabytes, per-card load and archive total (ARA 3577, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3577:
+    main: src/main.cr
